@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "codename": "dijun",
+  "model": "Xiaomi 15S Pro",
+  "soc": "xiaomi-xring-o1",
+  "engineering_stage": "stage-4",
+  "controls": {
+    "charge_bypass_80pct": true,
+    "ltpo_adaptive_refresh": [1, 10, 24, 30, 60, 90, 120],
+    "smart_aod_1hz_pixel_shift": true,
+    "dp_alt_mode_4k60": true,
+    "hald8_color_classic_film_lut": {
+      "supported": true,
+      "styles": ["natural", "vivid", "mono_natural", "mono_high_contrast", "identity_bypass"]
+    },
+    "anco_container": true
+  }
+}

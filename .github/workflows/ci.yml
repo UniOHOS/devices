@@ -1,0 +1,21 @@
+name: UniOHOS/devices Registry Schema & Hygiene Gate
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Run Hygiene & DCO Gate
+        run: python3 scripts/check_hygiene.py
+      - name: Validate All Registered Device Manifests (devices/<vendor>/<codename>/)
+        run: python3 scripts/validate_registry.py
