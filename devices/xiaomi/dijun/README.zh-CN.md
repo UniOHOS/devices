@@ -1,6 +1,6 @@
 [English](README.md) | **简体中文**
 
-# Xiaomi 15S Pro（`dijun`）— Stage 4（日常可用）
+# Xiaomi 15S Pro（`dijun`）— Stage 3（硬件适配中）
 
 **Xiaomi 15S Pro（`dijun`，小米玄戒 `XRING O1`）** 的机型声明档案与能力索引。
 

@@ -1,6 +1,6 @@
 **English** | [简体中文](README.zh-CN.md)
 
-# Xiaomi 15S Pro (`dijun`) — Stage 4 (Daily-Driver Ready)
+# Xiaomi 15S Pro (`dijun`) — Stage 3 (Hardware Adaptation)
 
 Device manifest and capability index for **Xiaomi 15S Pro (`dijun`, Xiaomi `XRING O1`)**.
 

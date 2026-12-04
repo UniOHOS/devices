@@ -3,7 +3,7 @@
   "codename": "dijun",
   "model": "Xiaomi 15S Pro",
   "soc": "xiaomi-xring-o1",
-  "engineering_stage": "stage-4",
+  "engineering_stage": "stage-3",
   "controls": {
     "charge_bypass_80pct": true,
     "ltpo_adaptive_refresh": [1, 10, 24, 30, 60, 90, 120],
